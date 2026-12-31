@@ -1,0 +1,14 @@
+[Unit]
+Description=Expire Kontiner logs and clean host caches under disk pressure
+After=docker.service
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/disk-guard.conf
+Environment=DOCKER_CONFIG=/run/disk-guard
+RuntimeDirectory=disk-guard
+RuntimeDirectoryMode=0700
+ExecStart=/usr/local/sbin/disk-guard --apply
+TimeoutStartSec=30min
+Nice=10
+IOSchedulingClass=idle
