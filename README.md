@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo/stacked/white/kontiner-messman-stacked-white.svg">
+    <img src="docs/images/logo/stacked/color/kontiner-messman-stacked-color.svg" alt="Kontiner Messman logo" width="200">
+  </picture>
+</p>
+
 # Kontiner Messman
 
 Messman runs on a Linux host as `disk-guard.service`. A systemd timer checks
